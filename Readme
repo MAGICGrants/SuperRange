@@ -1,0 +1,10 @@
+# SuperRange
+This repository contains a Java prototype of our SuperRange protocol implemented as a Maven project. The main implementation and test files are:
+
+1. **src/main/java/zkp/range/superrange/SuperRange.java**: Implements the prover in the class constructor and provides a `verify` method for proof verification.
+2. **src/test/java/zkp/SuperRangeTest.java**: Provides JUnit 4 tests. Its initialization method `init` can be configured to use one of three elliptic curves: **bn128**, **secp256k1**, or **curve25519**. `bn128` is used for the primary efficiency comparison, while `secp256k1` and `curve25519` demonstrate that the protocol does not rely on pairings. In the `testSuperRange` method, the three parameters **`size`**, **`length`**, and **`base`** specify the aggregation size, the number of digits in the range, and the base, respectively.
+
+
+
+
+ 
